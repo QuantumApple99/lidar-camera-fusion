@@ -1,0 +1,14 @@
+# KITTI data (download separately, see README)
+data_object_calib/
+data_object_image_2/
+data_object_velodyne/
+training/
+*.npy
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store

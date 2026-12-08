@@ -15,7 +15,7 @@ import os
 # In[2]:
 
 
-BASE_PATH = "/Users/quantumapple/Desktop/Masters/DATASCI507/stats507win2026/"  
+BASE_PATH = os.environ.get("KITTI_ROOT", ".")  # folder holding the KITTI data_object_* directories  
 FRAME_ID  = "000010"
 
 def load_image(frame_id):
